@@ -1,0 +1,17 @@
+# 1. Création de la bibliothèque
+vlib work
+# 2. Compilation
+vcom -93 basculeD.vhd
+vcom -93 reg4bitsnew.vhd
+vcom -93 Comparateur4bits.vhd
+vcom -93 Detect.vhd
+vcom -93 Memoire16bits.vhd
+vcom -93 Comparateur16bits.vhd
+vcom -93 Decodeur7Seg4x.vhd
+# 3. Compilation du Top-Level et du Testbench
+vcom -93 Serrure.vhd
+vcom -93 Serrure_tb.vhd
+# 4. Lancement et configuration de la vue
+vsim Serrure_tb
+view *
+run 400 ns
